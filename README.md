@@ -37,9 +37,6 @@ Languages & Tools
 
 GitHub Stats
 <div align="center">
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=goldenvante&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0f172a&title_color=f0abfc&icon_color=93c5fd&text_color=c9d1d9" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=goldenvante&layout=compact&theme=tokyonight&hide_border=true&bg_color=0f172a&title_color=f0abfc&text_color=c9d1d9" />
-<br>
 <img src="https://streak-stats.demolab.com?user=goldenvante&theme=tokyonight&hide_border=true&background=0f172a&ring=f0abfc&fire=f472b6&currStreakLabel=93c5fd" />
 <br>
 <img src="https://github-readme-activity-graph.vercel.app/graph?username=goldenvante&bg_color=0f172a&color=f0abfc&line=818cf8&point=ffffff&area=true&hide_border=true" />
