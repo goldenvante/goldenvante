@@ -1,16 +1,29 @@
-## Hi there 👋
+Hi, I'm Fernanda 👋
+Software Developer | React · Node.js · PostgreSQL
+stem girl · soft voice, dark aura 🖤
+code, coffee & quiet nights ☕
 
-<!--
-**goldenvante/goldenvante** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+About me
+🎓 Software Development & Networks Engineer (UVM)
+💻 Building web apps with React, Node.js and PostgreSQL
+🌱 Currently learning full-stack development with The Odin Project
+📱 Interested in web, mobile and data
+🇲🇽 Based in Toluca, Mexico
+Tech stack
+JavaScript
+React
+Node.js
+PostgreSQL
+HTML5
+CSS3
+Git
+GitHub
+Featured projects
+CV Application — React app to build and preview a CV
+Memory Card — React memory game
+MONARQ — Android app with Expo, Supabase and PostgreSQL
+Connect with me
+[LinkedIn](https://www.linkedin.com/in/maferdevs)
+[Instagram](https://www.instagram.com/ferxw)
 
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+don't look for me, I appear
